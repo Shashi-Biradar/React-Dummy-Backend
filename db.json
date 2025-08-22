@@ -1,0 +1,1723 @@
+{
+  "users": [
+    {
+      "firstName": "Will",
+      "lastName": "Jacks",
+      "email": "trainingdli2@gmail.com",
+      "mobileNo": "9032345245",
+      "password": "test@123",
+      "confirmPassword": "test@123",
+      "role": "admin",
+      "status": "inactive",
+      "id": "1"
+    },
+    {
+      "firstName": "Emily",
+      "lastName": "Smith",
+      "email": "emily.smith@example.com",
+      "mobileNo": "9123456789",
+      "password": "pass@456",
+      "confirmPassword": "pass@456",
+      "role": "admin",
+      "status": "active",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "firstName": "John",
+      "lastName": "Doe",
+      "mobileNo": "9234567890",
+      "email": "john.doe@example.com",
+      "password": "secure@789",
+      "confirmPassword": "secure@789",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "firstName": "Sarah",
+      "lastName": "Connor",
+      "mobileNo": "9345678901",
+      "email": "sarah.connor@example.com",
+      "password": "safe@321",
+      "confirmPassword": "safe@321",
+      "role": "admin",
+      "status": "inactive"
+    },
+    {
+      "firstName": "Michael",
+      "lastName": "Brown",
+      "email": "michael.brown@example.com",
+      "mobileNo": "9456789012",
+      "password": "hello@123",
+      "confirmPassword": "hello@123",
+      "role": "user",
+      "status": "active",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "firstName": "Anna",
+      "lastName": "Williams",
+      "mobileNo": "9567890123",
+      "email": "anna.williams@example.com",
+      "password": "pass@abc",
+      "confirmPassword": "pass@abc",
+      "role": "user",
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "firstName": "David",
+      "lastName": "Miller",
+      "mobileNo": "9678901234",
+      "email": "david.miller@example.com",
+      "password": "david@pass",
+      "confirmPassword": "david@pass",
+      "role": "user",
+      "status": "inactive"
+    },
+    {
+      "firstName": "Sophia",
+      "lastName": "Garcia",
+      "email": "sophia.garcia@example.com",
+      "mobileNo": "9789012345",
+      "password": "sophia@xyz",
+      "confirmPassword": "sophia@xyz",
+      "role": "admin",
+      "status": "active",
+      "id": "8"
+    },
+    {
+      "id": "9",
+      "firstName": "James",
+      "lastName": "Anderson",
+      "mobileNo": "9890123456",
+      "email": "james.anderson@example.com",
+      "password": "james@123",
+      "confirmPassword": "james@123",
+      "role": "admin",
+      "status": "inactive"
+    },
+    {
+      "id": "893e",
+      "firstName": "Shashikumar",
+      "lastName": "Biradar",
+      "email": "shashibirdar02@gmail.com",
+      "mobileNo": "8867069649",
+      "password": "shashi",
+      "confirmPassword": "shashi",
+      "role": "admin",
+      "status": "inactive"
+    },
+    {
+      "id": "b313",
+      "firstName": "abhi",
+      "lastName": "halembur",
+      "email": "abhihalembur@gmail.com",
+      "mobileNo": "9353805109",
+      "password": "abhi",
+      "confirmPassword": "abhi",
+      "role": "user",
+      "status": "active"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": 101,
+      "customerName": "Digital Lync",
+      "deliveryAddress": "123 Main St, Cityville",
+      "items": [
+        {
+          "itemName": "Burger",
+          "quantity": 2,
+          "price": 5.99
+        },
+        {
+          "itemName": "Fries",
+          "quantity": 1,
+          "price": 2.99
+        },
+        {
+          "itemName": "Coke",
+          "quantity": 1,
+          "price": 1.99
+        }
+      ],
+      "totalAmount": 16.96,
+      "orderStatus": "Delivered",
+      "deliveryTime": "2024-10-04T12:30:00Z",
+      "paymentMethod": "Credit Card",
+      "id": "8c08"
+    },
+    {
+      "orderId": 102,
+      "customerName": "Jane Smith",
+      "deliveryAddress": "456 Oak St, Townsville",
+      "items": [
+        {
+          "itemName": "Pizza",
+          "quantity": 1,
+          "price": 12.99
+        },
+        {
+          "itemName": "Garlic Bread",
+          "quantity": 1,
+          "price": 3.99
+        }
+      ],
+      "totalAmount": 16.98,
+      "orderStatus": "On the way",
+      "deliveryTime": "2024-10-03T13:00:00Z",
+      "paymentMethod": "Cash",
+      "id": "f91f"
+    },
+    {
+      "orderId": 103,
+      "customerName": "Tom Johnson",
+      "deliveryAddress": "789 Pine St, Villagetown",
+      "items": [
+        {
+          "itemName": "Sushi Roll",
+          "quantity": 3,
+          "price": 8.99
+        },
+        {
+          "itemName": "Miso Soup",
+          "quantity": 2,
+          "price": 2.99
+        }
+      ],
+      "totalAmount": 32.94,
+      "orderStatus": "Preparing",
+      "deliveryTime": "2024-10-02T13:30:00Z",
+      "paymentMethod": "PayPal",
+      "id": "f88a"
+    },
+    {
+      "orderId": 104,
+      "customerName": "Alice Brown",
+      "deliveryAddress": "321 Elm St, Cityville",
+      "items": [
+        {
+          "itemName": "Chicken Wings",
+          "quantity": 2,
+          "price": 6.99
+        },
+        {
+          "itemName": "Salad",
+          "quantity": 1,
+          "price": 3.99
+        }
+      ],
+      "totalAmount": 17.97,
+      "orderStatus": "Delivered",
+      "deliveryTime": "2024-10-01T14:00:00Z",
+      "paymentMethod": "Credit Card",
+      "id": "2749"
+    },
+    {
+      "orderId": 105,
+      "customerName": "Bob Martin",
+      "deliveryAddress": "654 Willow St, Townsville",
+      "items": [
+        {
+          "itemName": "Tacos",
+          "quantity": 3,
+          "price": 4.99
+        },
+        {
+          "itemName": "Churros",
+          "quantity": 1,
+          "price": 2.99
+        }
+      ],
+      "totalAmount": 17.96,
+      "orderStatus": "On the way",
+      "deliveryTime": "2024-10-04T14:30:00Z",
+      "paymentMethod": "Cash",
+      "id": "c4f1"
+    },
+    {
+      "orderId": 106,
+      "customerName": "Sara White",
+      "deliveryAddress": "789 Birch St, Villagetown",
+      "items": [
+        {
+          "itemName": "Spaghetti",
+          "quantity": 1,
+          "price": 9.99
+        },
+        {
+          "itemName": "Garlic Bread",
+          "quantity": 1,
+          "price": 2.99
+        }
+      ],
+      "totalAmount": 12.98,
+      "orderStatus": "Preparing",
+      "deliveryTime": "2024-10-04T15:00:00Z",
+      "paymentMethod": "PayPal",
+      "id": "38b4"
+    },
+    {
+      "orderId": 107,
+      "customerName": "Tommy Lee",
+      "deliveryAddress": "111 Maple St, Cityville",
+      "items": [
+        {
+          "itemName": "Ramen",
+          "quantity": 2,
+          "price": 8.99
+        },
+        {
+          "itemName": "Tempura",
+          "quantity": 1,
+          "price": 4.99
+        }
+      ],
+      "totalAmount": 22.97,
+      "orderStatus": "Delivered",
+      "deliveryTime": "2024-10-04T15:30:00Z",
+      "paymentMethod": "Credit Card",
+      "id": "6821"
+    },
+    {
+      "orderId": 108,
+      "customerName": "Emma Green",
+      "deliveryAddress": "222 Cedar St, Townsville",
+      "items": [
+        {
+          "itemName": "Burrito",
+          "quantity": 1,
+          "price": 7.99
+        },
+        {
+          "itemName": "Nachos",
+          "quantity": 1,
+          "price": 5.99
+        }
+      ],
+      "totalAmount": 13.98,
+      "orderStatus": "On the way",
+      "deliveryTime": "2024-10-04T16:00:00Z",
+      "paymentMethod": "Cash",
+      "id": "1e98"
+    },
+    {
+      "orderId": 109,
+      "customerName": "Jack Brown",
+      "deliveryAddress": "333 Spruce St, Villagetown",
+      "items": [
+        {
+          "itemName": "Pho",
+          "quantity": 1,
+          "price": 10.99
+        },
+        {
+          "itemName": "Spring Rolls",
+          "quantity": 1,
+          "price": 4.99
+        }
+      ],
+      "totalAmount": 15.98,
+      "orderStatus": "Preparing",
+      "deliveryTime": "2024-10-04T16:30:00Z",
+      "paymentMethod": "PayPal",
+      "id": "d5fc"
+    },
+    {
+      "orderId": 110,
+      "customerName": "Olivia Johnson",
+      "deliveryAddress": "444 Oak St, Cityville",
+      "items": [
+        {
+          "itemName": "Salmon Sushi",
+          "quantity": 3,
+          "price": 12.99
+        },
+        {
+          "itemName": "Green Tea",
+          "quantity": 1,
+          "price": 2.99
+        }
+      ],
+      "totalAmount": 41.96,
+      "orderStatus": "Delivered",
+      "deliveryTime": "2024-10-04T17:00:00Z",
+      "paymentMethod": "Credit Card",
+      "id": "8f97"
+    }
+  ],
+  "voters": [
+    {
+      "name": "John Doe",
+      "age": "35",
+      "gender": "Male",
+      "city": "New York",
+      "hasVoted": "true",
+      "id": "voter_001"
+    },
+    {
+      "name": "Jane Smith",
+      "age": "26",
+      "gender": "Male",
+      "city": "Los angels",
+      "hasVoted": "true",
+      "id": "voter_002"
+    },
+    {
+      "id": "voter_003",
+      "name": "Michael John",
+      "age": 45,
+      "gender": "Male",
+      "city": "Chicago",
+      "hasVoted": true
+    },
+    {
+      "id": "voter_004",
+      "name": "Emily Davis",
+      "age": 32,
+      "gender": "Female",
+      "city": "Houston",
+      "hasVoted": false
+    },
+    {
+      "id": "voter_005",
+      "name": "Daniel Wilson",
+      "age": 22,
+      "gender": "Male",
+      "city": "Phoenix",
+      "hasVoted": false
+    },
+    {
+      "id": "voter_006",
+      "name": "Emily Davis",
+      "age": 32,
+      "gender": "Female",
+      "city": "Paris",
+      "hasVoted": true
+    },
+    {
+      "name": "John Doe",
+      "age": "35",
+      "gender": "Male",
+      "city": "New York",
+      "hasVoted": "false",
+      "id": "voter_001"
+    },
+    {
+      "id": "voter_002",
+      "name": "Jane Smith",
+      "age": 28,
+      "gender": "Female",
+      "city": "New York",
+      "hasVoted": false
+    },
+    {
+      "id": "voter_003",
+      "name": "Michael John",
+      "age": 45,
+      "gender": "Male",
+      "city": "Chicago",
+      "hasVoted": true
+    },
+    {
+      "id": "voter_004",
+      "name": "Emily Davis",
+      "age": 32,
+      "gender": "Female",
+      "city": "Houston",
+      "hasVoted": false
+    },
+    {
+      "id": "voter_005",
+      "name": "Mahesh Mudiraj",
+      "age": 22,
+      "gender": "Male",
+      "city": "Mannali",
+      "hasVoted": false
+    },
+    {
+      "id": "voter_006",
+      "name": "Rehan Patel",
+      "age": 32,
+      "gender": "Male",
+      "city": "Humnabad",
+      "hasVoted": true
+    },
+    {
+      "name": "Abhi Halembur",
+      "age": "21",
+      "gender": "Male",
+      "city": "Bidar",
+      "hasVoted": "false",
+      "id": "0194"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust_002",
+      "name": "Bob Smith HJK",
+      "email": "bob.smith@example.com",
+      "age": 42,
+      "location": {
+        "city": "Denver",
+        "state": "Colorado",
+        "country": "USA"
+      },
+      "isPremiumMember": false
+    },
+    {
+      "id": "cust_005",
+      "name": "Ella San Francisco",
+      "email": "ella.white@example.com",
+      "age": 29,
+      "location": {
+        "city": "San Francisco",
+        "state": "California",
+        "country": "USA"
+      },
+      "isPremiumMember": true
+    },
+    {
+      "id": "668e",
+      "name": "Arun J",
+      "email": "arun@gmail.com",
+      "age": "25",
+      "isPremiumMember": true,
+      "location": {
+        "city": "",
+        "state": "",
+        "country": ""
+      }
+    },
+    {
+      "id": "471c",
+      "name": "",
+      "email": "arun@gmail.com",
+      "age": "26",
+      "isPremiumMember": true,
+      "location": {
+        "city": "Hyderabad",
+        "state": "",
+        "country": ""
+      }
+    },
+    {
+      "id": "1857",
+      "name": "",
+      "email": "",
+      "age": "",
+      "isPremiumMember": false,
+      "location": {
+        "city": "",
+        "state": "",
+        "country": ""
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Amit Sharma",
+      "phone": "9876543210",
+      "email": "amit.sharma@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Priya Gupta",
+      "phone": "9123456789",
+      "email": "priya.gupta@example.com"
+    },
+    {
+      "id": "3",
+      "name": "Rohan Mehta",
+      "phone": "9001234567",
+      "email": "rohan.mehta@example.com"
+    },
+    {
+      "id": "4",
+      "name": "Neha Singh",
+      "phone": "9812345678",
+      "email": "neha.singh@example.com"
+    },
+    {
+      "id": "5",
+      "name": "Vikram Rao",
+      "phone": "9911223344",
+      "email": "vikram.rao@example.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "2",
+      "name": "ASUS TUF Gaming F15 (15.6 inch, Black)",
+      "price": 59990,
+      "discount": 15,
+      "imgSrc": "https://m.media-amazon.com/images/I/61nTNphSBvL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "Intel Core i5 11th Gen",
+        "8GB RAM, 512GB SSD",
+        "15.6\" FHD Display, 144Hz Refresh Rate",
+        "NVIDIA GTX 1650 Graphics",
+        "1 Year Warranty"
+      ],
+      "category": "laptop",
+      "inStock": false
+    },
+    {
+      "id": "3",
+      "name": "Redmi Note 13 Pro (Moonlight Silver, 128 GB) (6 GB RAM)",
+      "price": 15999,
+      "discount": 20,
+      "imgSrc": "https://m.media-amazon.com/images/I/71MGSe0lcML._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "6 GB RAM | 128 GB ROM | Expandable Upto 512 GB",
+        "17.09 cm (6.73 inch) Full HD+ AMOLED Display",
+        "108MP + 8MP + 2MP | 16MP Front Camera",
+        "5000 mAh Battery",
+        "Qualcomm Snapdragon 695 Processor",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "mobile",
+      "inStock": false
+    },
+    {
+      "id": "4",
+      "name": "Realme Narzo 60x (Nebula Purple, 128 GB) (8 GB RAM)",
+      "price": 14999,
+      "discount": 18,
+      "imgSrc": "https://m.media-amazon.com/images/I/71w-mmKgIfL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "8 GB RAM | 128 GB ROM | Expandable Upto 1 TB",
+        "16.5 cm (6.5 inch) FHD+ AMOLED Display",
+        "64MP + 2MP | 16MP Front Camera",
+        "5000 mAh Battery",
+        "Dimensity 6100+ Processor",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "mobile",
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "iPhone 15 Pro (Titanium Gray, 256 GB)",
+      "price": 134999,
+      "discount": 5,
+      "imgSrc": "https://m.media-amazon.com/images/I/61Ony8rgwEL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "256 GB ROM",
+        "15.54 cm (6.1 inch) Super Retina XDR Display",
+        "48MP + 12MP | 12MP Front Camera",
+        "A17 Pro Chip",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "mobile",
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "OnePlus Nord CE 3 Lite (Pastel Lime, 128 GB) (8 GB RAM)",
+      "price": 19999,
+      "discount": 10,
+      "imgSrc": "https://m.media-amazon.com/images/I/61QRgOgBx0L._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "8 GB RAM | 128 GB ROM | Expandable Upto 1 TB",
+        "17.07 cm (6.72 inch) Full HD+ AMOLED Display",
+        "108MP + 2MP | 16MP Front Camera",
+        "5000 mAh Battery",
+        "Qualcomm Snapdragon 695 Processor",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "mobile",
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "POCO X5 Pro (Horizon Blue, 128 GB) (6 GB RAM)",
+      "price": 18999,
+      "discount": 22,
+      "imgSrc": "https://m.media-amazon.com/images/I/51dGqSFNrDL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "6 GB RAM | 128 GB ROM | Expandable Upto 1 TB",
+        "16.94 cm (6.67 inch) Full HD+ AMOLED Display",
+        "64MP + 8MP + 2MP | 16MP Front Camera",
+        "5000 mAh Battery",
+        "Qualcomm Snapdragon 778G Processor",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "mobile",
+      "inStock": false
+    },
+    {
+      "id": "8",
+      "name": "Dell Inspiron 15 (Ryzen 5 Hexa Core, 16GB, 512GB SSD, Windows 11)",
+      "price": 52999,
+      "discount": 18,
+      "imgSrc": "https://m.media-amazon.com/images/I/71mFAMHkWyL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "AMD Ryzen 5 Hexa Core Processor",
+        "16GB DDR4 RAM | 512GB SSD",
+        "15.6\" Full HD Anti-glare Display",
+        "Integrated AMD Radeon Graphics",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "laptop",
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "name": "HP Pavilion x360 (Core i5 12th Gen, 8GB, 512GB SSD, Windows 11)",
+      "price": 74999,
+      "discount": 12,
+      "imgSrc": "https://m.media-amazon.com/images/I/71RUyskVR+L._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "Intel Core i5 12th Gen Processor",
+        "8GB DDR4 RAM | 512GB SSD",
+        "14\" Full HD Touchscreen Display",
+        "Intel Iris Xe Graphics",
+        "360-degree Hinge | Backlit Keyboard",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "laptop",
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "name": "Apple MacBook Air M2 (8GB, 256GB SSD, macOS)",
+      "price": 114900,
+      "discount": 8,
+      "imgSrc": "https://m.media-amazon.com/images/I/71jG+e7roXL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "Apple M2 Chip with 8-Core CPU and 10-Core GPU",
+        "8GB Unified Memory | 256GB SSD",
+        "13.6\" Liquid Retina Display",
+        "18 Hours Battery Life",
+        "macOS Monterey",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "laptop",
+      "inStock": true
+    },
+    {
+      "id": "11",
+      "name": "Acer Nitro 5 (Core i7 11th Gen, 16GB, 1TB SSD, RTX 3060)",
+      "price": 99999,
+      "discount": 15,
+      "imgSrc": "https://m.media-amazon.com/images/I/51GGNToj7aL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "Intel Core i7 11th Gen Processor",
+        "16GB DDR4 RAM | 1TB SSD",
+        "15.6\" FHD IPS Display | 144Hz Refresh Rate",
+        "NVIDIA GeForce RTX 3060 Graphics",
+        "4-Zone RGB Backlit Keyboard",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "laptop",
+      "inStock": true
+    },
+    {
+      "id": "12",
+      "name": "Lenovo IdeaPad Slim 3 (Core i3 12th Gen, 8GB, 256GB SSD, Windows 11)",
+      "price": 35999,
+      "discount": 20,
+      "imgSrc": "https://m.media-amazon.com/images/I/81+SKGgJ9yL._AC_UY327_FMwebp_QL65_.jpg",
+      "specifications": [
+        "Intel Core i3 12th Gen Processor",
+        "8GB DDR4 RAM | 256GB SSD",
+        "15.6\" FHD Anti-glare Display",
+        "Integrated Intel UHD Graphics",
+        "Lightweight and Portable Design",
+        "1 Year Manufacturer Warranty"
+      ],
+      "category": "laptop",
+      "inStock": false
+    },
+    {
+      "id": "51d6",
+      "name": "HP 15s, 12th Gen Intel Core i3-1215U, 8GB DDR4, 512GB SSD, (Win 11, Office 21, Silver, 1.69kg)",
+      "price": "35000",
+      "discount": "21",
+      "specifications": "【6-core 12th Gen Intel Core i3-1215U】Unleash your productivity with this high-performing processor. With 8 threads and 10MB L3 cache, it's designed for quick, efficient multitasking.",
+      "imgSrc": "https://m.media-amazon.com/images/I/414PYK9yXXL._SX300_SY300_QL70_FMwebp_.jpg"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "1",
+      "title": "Team Standup",
+      "organizer": "John Doe",
+      "participants": [
+        "Alice",
+        "Bob",
+        "Charlie"
+      ],
+      "date": "2025-01-05",
+      "time": "09:00 AM",
+      "duration": "30 mins",
+      "location": "Conference Room A"
+    },
+    {
+      "id": "2",
+      "title": "Project Planning",
+      "organizer": "Jane Smith",
+      "participants": [
+        "Alice",
+        "Bob",
+        "David"
+      ],
+      "date": "2025-01-06",
+      "time": "11:00 AM",
+      "duration": "1 hour",
+      "location": "Zoom"
+    },
+    {
+      "id": "3",
+      "title": "Client Presentation",
+      "organizer": "Chris Johnson",
+      "participants": [
+        "Emily",
+        "Frank",
+        "Grace"
+      ],
+      "date": "2025-01-07",
+      "time": "02:00 PM",
+      "duration": "45 mins",
+      "location": "Board Room"
+    },
+    {
+      "id": "4",
+      "title": "Weekly Review",
+      "organizer": "Sarah Lee",
+      "participants": [
+        "Alice",
+        "John",
+        "Charlie"
+      ],
+      "date": "2025-01-08",
+      "time": "04:00 PM",
+      "duration": "1 hour",
+      "location": "Microsoft Teams"
+    }
+  ],
+  "tickets": [
+    {
+      "ticketId": "TKT001",
+      "subject": "Unable to login to account",
+      "description": "User unable to log in despite using correct credentials. Password reset also failed.",
+      "status": "Open",
+      "priority": "High",
+      "createdDate": "2025-01-20",
+      "updatedDate": "2025-01-25",
+      "dueDate": "2025-01-27",
+      "assignedTo": "John Doe",
+      "escalated": false,
+      "resolution": null,
+      "category": "Login Issues",
+      "tags": [
+        "login",
+        "authentication"
+      ],
+      "customer": {
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "phone": "+1234567890",
+        "organization": "Tech Solutions"
+      },
+      "id": "33de"
+    },
+    {
+      "ticketId": "TKT002",
+      "subject": "Website not loading",
+      "description": "Website is not loading on multiple browsers. Cleared cache, still no success.",
+      "status": "In Progress",
+      "priority": "Critical",
+      "createdDate": "2025-01-22",
+      "updatedDate": "2025-01-25",
+      "dueDate": "2025-01-26",
+      "assignedTo": "Sarah Connor",
+      "escalated": true,
+      "resolution": null,
+      "category": "Website Issues",
+      "tags": [
+        "website",
+        "critical"
+      ],
+      "customer": {
+        "name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "phone": "+9876543210",
+        "organization": "WebCorp Inc."
+      },
+      "id": "e325"
+    },
+    {
+      "ticketId": "TKT003",
+      "subject": "Payment failure during checkout",
+      "description": "Payment gateway error while trying to pay using a credit card.",
+      "status": "Resolved",
+      "priority": "Medium",
+      "createdDate": "2025-01-21",
+      "updatedDate": "2025-01-23",
+      "dueDate": "2025-01-24",
+      "assignedTo": "Emily Davis",
+      "escalated": false,
+      "resolution": "Payment gateway fixed, and customer successfully completed the purchase.",
+      "category": "Payment Issues",
+      "tags": [
+        "payment",
+        "checkout",
+        "gateway"
+      ],
+      "customer": {
+        "name": "Charlie Green",
+        "email": "charlie.green@example.com",
+        "phone": "+1928374650",
+        "organization": "E-Shop"
+      },
+      "id": "d609"
+    },
+    {
+      "ticketId": "TKT004",
+      "subject": "Request for password reset",
+      "description": "Customer has not received a password reset email despite multiple attempts.",
+      "status": "Pending Customer Response",
+      "priority": "Low",
+      "createdDate": "2025-01-19",
+      "updatedDate": "2025-01-21",
+      "dueDate": "2025-01-25",
+      "assignedTo": "Mike Johnson",
+      "escalated": false,
+      "resolution": null,
+      "category": "Account Support",
+      "tags": [
+        "password",
+        "reset"
+      ],
+      "customer": {
+        "name": "Diana White",
+        "email": "diana.white@example.com",
+        "phone": "+1827364547",
+        "organization": "TechPro"
+      },
+      "id": "92c0"
+    },
+    {
+      "ticketId": "TKT005",
+      "subject": "Feature not working in the mobile app",
+      "description": "Push notifications are not working in the Android app.",
+      "status": "Open",
+      "priority": "Medium",
+      "createdDate": "2025-01-18",
+      "updatedDate": "2025-01-19",
+      "dueDate": "2025-01-28",
+      "assignedTo": "Alex White",
+      "escalated": true,
+      "resolution": null,
+      "category": "Mobile App Issues",
+      "tags": [
+        "mobile app",
+        "notifications"
+      ],
+      "customer": {
+        "name": "Ethan Hunt",
+        "email": "ethan.hunt@example.com",
+        "phone": "+1098765432",
+        "organization": "IMF Analytics"
+      },
+      "id": "0970"
+    },
+    {
+      "ticketId": "TKT006",
+      "subject": "Unable to access admin panel",
+      "description": "Admin panel returns a 403 Forbidden error for authorized users.",
+      "status": "In Progress",
+      "priority": "High",
+      "createdDate": "2025-01-23",
+      "updatedDate": "2025-01-25",
+      "dueDate": "2025-01-29",
+      "assignedTo": "Jane Smith",
+      "escalated": true,
+      "resolution": null,
+      "category": "Admin Access Issues",
+      "tags": [
+        "admin",
+        "access"
+      ],
+      "customer": {
+        "name": "Bruce Wayne",
+        "email": "bruce.wayne@example.com",
+        "phone": "+1100223344",
+        "organization": "Wayne Enterprises"
+      },
+      "id": "b0e4"
+    },
+    {
+      "ticketId": "TKT007",
+      "subject": "Bug in reporting dashboard",
+      "description": "Generated reports show incorrect data for the last quarter.",
+      "status": "Open",
+      "priority": "Low",
+      "createdDate": "2025-01-20",
+      "updatedDate": "2025-01-21",
+      "dueDate": "2025-02-01",
+      "assignedTo": "Kevin Taylor",
+      "escalated": false,
+      "resolution": null,
+      "category": "Reporting Issues",
+      "tags": [
+        "dashboard",
+        "reports"
+      ],
+      "customer": {
+        "name": "Clark Kent",
+        "email": "clark.kent@example.com",
+        "phone": "+1202334455",
+        "organization": "Daily Planet"
+      },
+      "id": "95ee"
+    },
+    {
+      "ticketId": "TKT008",
+      "subject": "Integration issue with third-party API",
+      "description": "API response is returning a 500 error for all requests.",
+      "status": "Resolved",
+      "priority": "High",
+      "createdDate": "2025-01-15",
+      "updatedDate": "2025-01-16",
+      "dueDate": "2025-01-17",
+      "assignedTo": "Lucy Brown",
+      "escalated": false,
+      "resolution": "Issue fixed on the third-party API server.",
+      "category": "Integration Issues",
+      "tags": [
+        "API",
+        "integration"
+      ],
+      "customer": {
+        "name": "Lois Lane",
+        "email": "lois.lane@example.com",
+        "phone": "+1456789101",
+        "organization": "Media Corp"
+      },
+      "id": "9904"
+    },
+    {
+      "ticketId": "TKT009",
+      "subject": "Request for data migration",
+      "description": "Customer wants to migrate their data from the old system to the new platform.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "createdDate": "2025-01-10",
+      "updatedDate": "2025-01-20",
+      "dueDate": "2025-02-05",
+      "assignedTo": "Peter Parker",
+      "escalated": false,
+      "resolution": null,
+      "category": "Data Migration",
+      "tags": [
+        "migration",
+        "data"
+      ],
+      "customer": {
+        "name": "Tony Stark",
+        "email": "tony.stark@example.com",
+        "phone": "+1876543210",
+        "organization": "Stark Industries"
+      },
+      "id": "8447"
+    },
+    {
+      "ticketId": "TKT010",
+      "subject": "Account suspended without reason",
+      "description": "User's account was suspended without prior notice or explanation.",
+      "status": "Open",
+      "priority": "High",
+      "createdDate": "2025-01-25",
+      "updatedDate": "2025-01-25",
+      "dueDate": "2025-01-30",
+      "assignedTo": "Natasha Romanoff",
+      "escalated": true,
+      "resolution": null,
+      "category": "Account Issues",
+      "tags": [
+        "suspension",
+        "account"
+      ],
+      "customer": {
+        "name": "Steve Rogers",
+        "email": "steve.rogers@example.com",
+        "phone": "+1543210987",
+        "organization": "SHIELD"
+      },
+      "id": "de55"
+    }
+  ],
+  "employees": [
+    {
+      "firstname": "Charlie",
+      "lastname": "Brown",
+      "email": "charlie.brown@example.com",
+      "phoneno": "456-789-1124",
+      "password": "test@123",
+      "role": "admin",
+      "id": "abc4"
+    },
+    {
+      "firstname": "David",
+      "lastname": "Williams",
+      "email": "david.williams@example.com",
+      "phoneno": "567-890-1234",
+      "password": "test@123",
+      "role": "admin",
+      "id": "abc5"
+    },
+    {
+      "firstname": "Emma",
+      "lastname": "Miller",
+      "id": "abc6",
+      "email": "emma.miller@example.com",
+      "phoneno": "678-901-2345",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Frank",
+      "lastname": "Davis",
+      "id": "abc7",
+      "email": "frank.davis@example.com",
+      "phoneno": "789-012-3456",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Grace",
+      "lastname": "Garcia",
+      "id": "abc8",
+      "email": "grace.garcia@example.com",
+      "phoneno": "890-123-4567",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Henry",
+      "lastname": "Martinez",
+      "id": "abc9",
+      "email": "henry.martinez@example.com",
+      "phoneno": "901-234-5678",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Isabella",
+      "lastname": "Lopez",
+      "id": "abc10",
+      "email": "isabella.lopez@example.com",
+      "phoneno": "012-345-6789",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Jack",
+      "lastname": "Gonzalez",
+      "id": "abc11",
+      "email": "jack.gonzalez@example.com",
+      "phoneno": "123-456-7891",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Karen",
+      "lastname": "Wilson",
+      "id": "abc12",
+      "email": "karen.wilson@example.com",
+      "phoneno": "234-567-8902",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Liam",
+      "lastname": "Anderson",
+      "id": "abc13",
+      "email": "liam.anderson@example.com",
+      "phoneno": "345-678-9013",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Mia",
+      "lastname": "Thomas",
+      "id": "abc14",
+      "email": "mia.thomas@example.com",
+      "phoneno": "456-789-0124",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Nathan",
+      "lastname": "Taylor",
+      "id": "abc15",
+      "email": "nathan.taylor@example.com",
+      "phoneno": "567-890-1235",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Olivia",
+      "lastname": "Hernandez",
+      "id": "abc16",
+      "email": "olivia.hernandez@example.com",
+      "phoneno": "678-901-2346",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Quinn",
+      "lastname": "Martin",
+      "id": "abc18",
+      "email": "quinn.martin@example.com",
+      "phoneno": "890-123-4568",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Rachel",
+      "lastname": "Jackson",
+      "id": "abc19",
+      "email": "rachel.jackson@example.com",
+      "phoneno": "901-234-5679",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Samuel",
+      "lastname": "White",
+      "id": "abc20",
+      "email": "samuel.white@example.com",
+      "phoneno": "012-345-6780",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "firstname": "Tina",
+      "lastname": "Harris",
+      "id": "abc21",
+      "email": "tina.harris@example.com",
+      "phoneno": "123-456-7892",
+      "password": "test@123",
+      "role": "employee"
+    },
+    {
+      "id": "013d",
+      "firstname": "Shashi",
+      "lastname": "Biradar",
+      "email": "shashibirdar02@gmail.com",
+      "phoneno": "1711200515",
+      "password": "Apii@!23",
+      "role": "employee"
+    },
+    {
+      "id": "bb36",
+      "firstname": "mahesh",
+      "lastname": "mudiraj",
+      "email": "mahesh402@gmail.com",
+      "phoneno": "234-567-8901",
+      "password": "Mahi@!23",
+      "role": "employee"
+    }
+  ],
+  "leaves": [
+    {
+      "id": "1",
+      "name": "Priya Gupta",
+      "duration": 5,
+      "startDate": "22/04/2022",
+      "endDate": "28/04/2022",
+      "type": "Sick",
+      "reason": "Personal"
+    },
+    {
+      "id": "2",
+      "name": "Priya Gupta",
+      "duration": 7,
+      "startDate": "01/05/2022",
+      "endDate": "07/05/2022",
+      "type": "Annual",
+      "reason": "Vacation"
+    },
+    {
+      "id": "3",
+      "name": "Priya Gupta",
+      "duration": 120,
+      "startDate": "22/04/2022",
+      "endDate": "28/06/2022",
+      "type": "Maternity",
+      "reason": "Child Care"
+    },
+    {
+      "id": "4",
+      "name": "Priya Gupta",
+      "duration": 5,
+      "startDate": "10/06/2022",
+      "endDate": "15/06/2022",
+      "type": "Sick",
+      "reason": "Personal"
+    },
+    {
+      "id": "5",
+      "name": "Priya Gupta",
+      "duration": 10,
+      "startDate": "01/03/2022",
+      "endDate": "10/03/2022",
+      "type": "Compassionate",
+      "reason": "Family Emergency"
+    },
+    {
+      "id": "6",
+      "name": "Priya Gupta",
+      "duration": 7,
+      "startDate": "15/08/2022",
+      "endDate": "21/08/2022",
+      "type": "Annual",
+      "reason": "Travel"
+    },
+    {
+      "id": "7",
+      "name": "Priya Gupta",
+      "duration": 14,
+      "startDate": "01/07/2022",
+      "endDate": "15/07/2022",
+      "type": "Maternity",
+      "reason": "Child Care"
+    },
+    {
+      "id": "8",
+      "name": "Priya Gupta",
+      "duration": 3,
+      "startDate": "20/09/2022",
+      "endDate": "23/09/2022",
+      "type": "Sick",
+      "reason": "Health"
+    },
+    {
+      "id": "9",
+      "name": "Priya Gupta",
+      "duration": 5,
+      "startDate": "05/10/2022",
+      "endDate": "10/10/2022",
+      "type": "Compassionate",
+      "reason": "Funeral"
+    },
+    {
+      "id": "10",
+      "name": "Priya Gupta",
+      "duration": 10,
+      "startDate": "25/12/2022",
+      "endDate": "04/01/2023",
+      "type": "Annual",
+      "reason": "New Year Vacation"
+    },
+    {
+      "id": "72b1",
+      "startDate": "2025-02-05",
+      "endDate": "2025-02-07",
+      "duration": "3",
+      "resumptionDate": "2025-02-10",
+      "reason": "Personal",
+      "reliefOfficer": "Manideep",
+      "type": "Annual"
+    },
+    {
+      "id": "6700",
+      "startDate": "2025-02-05",
+      "endDate": "2025-02-07",
+      "duration": "3",
+      "resumptionDate": "2025-02-06",
+      "reason": "Personal",
+      "reliefOfficer": "Manideep",
+      "name": "Bhargav K",
+      "type": "Sick"
+    }
+  ],
+  "groceries": [
+    {
+      "id": "1",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-2940-2940,pr-true,f-auto,q-80/cms/product_variant/fe746527-b4a4-45e9-a8ea-034c9b675ccd.jpeg",
+      "name": "Strawberry",
+      "quantity": "1 pack (Approx. 160g)",
+      "price": 82,
+      "discount": "10% Off",
+      "category": "fruit"
+    },
+    {
+      "id": "2",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/c1090b9c-d3f9-43d9-a46e-70ff482990b2.jpeg",
+      "name": "Banana Elaichi / Yelakki",
+      "quantity": "1 pack (Approx. 160g)",
+      "price": 48,
+      "discount": "30% Off",
+      "category": "fruit"
+    },
+    {
+      "id": "3",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/679f8906-5e13-4b27-9f73-00caec87200d.jpeg",
+      "name": "Cucumber Green",
+      "quantity": "500 g",
+      "price": 29,
+      "discount": "25% Off",
+      "category": "vegetable"
+    },
+    {
+      "id": "4",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/19885a90-eef8-4b09-b17d-3ecf3200caf7.jpeg ",
+      "name": "Pineapple",
+      "quantity": "1 pc (Approx. 900g - 1.2kg)",
+      "price": 96,
+      "discount": "20% Off",
+      "category": "fruit"
+    },
+    {
+      "id": "5",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/3383b1f8-c1be-4e07-ad30-74418513f8fc.jpeg ",
+      "name": "Onion",
+      "quantity": "1 kg",
+      "price": 41,
+      "discount": "15% Off",
+      "category": "vegetable"
+    },
+    {
+      "id": "6",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/41dac350-b4a0-434a-9653-2ea45fe9887e.jpeg ",
+      "name": "Cauliflower ",
+      "quantity": "300g",
+      "price": 24,
+      "discount": "25% Off",
+      "category": "vegetable"
+    },
+    {
+      "id": "7",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-1058-1058,pr-true,f-auto,q-80/cms/product_variant/34340458-95d1-4759-909c-2decebe3ba3d.jpeg ",
+      "name": "Assorted Roses",
+      "quantity": "100 g",
+      "price": 20,
+      "discount": "40% Off",
+      "category": "flower"
+    },
+    {
+      "id": "8",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/65e97ee0-fd7c-4991-b710-039894c8b74a.jpeg ",
+      "name": "Chrysanthemum Yellow",
+      "quantity": "100g",
+      "price": 24,
+      "discount": "20% Off",
+      "category": "flower"
+    },
+    {
+      "id": "9",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-909-844,pr-true,f-auto,q-80/cms/product_variant/b3b5191f-5e3b-4778-bf41-074b981b6360.png ",
+      "name": "Hoovu Fresh Lotus 2 pc Combo",
+      "quantity": "2 pc X 2",
+      "price": 160,
+      "discount": "10% Off",
+      "category": "flower"
+    },
+    {
+      "id": "10",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/9c45acfa-024c-4400-b46e-098580358421.jpeg",
+      "name": "Mango Banganapalli",
+      "quantity": "1 kg",
+      "price": 231,
+      "discount": "30% Off",
+      "category": "mango"
+    },
+    {
+      "id": "11",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/757dc35c-6bd8-487e-bb38-ea47faa67dfa.jpeg ",
+      "name": "Mango Sindhura",
+      "quantity": "1 kg (Approx. 6pcs )",
+      "price": 220,
+      "discount": "20% Off",
+      "category": "mango"
+    },
+    {
+      "id": "12",
+      "imgUrl": "https://cdn.zeptonow.com/production/tr:w-400,ar-3000-3000,pr-true,f-auto,q-80/cms/product_variant/143c1ec3-6467-4dfd-8dfd-da6b7b20a185.jpeg ",
+      "name": "Mango Totapuri Raw",
+      "quantity": "1 kg (Approx. 4pcs - 5pcs)",
+      "price": 194,
+      "discount": "40% Off",
+      "category": "mango"
+    }
+  ],
+  "flights": [
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/6E.png?v=19",
+      "name": "IndiGo",
+      "seatType": "6E 684",
+      "startTime": "22:00",
+      "endTime": "23:20",
+      "timeTaken": "01 h 20 m",
+      "stop": "Non stop",
+      "departure": "Bengaluru",
+      "destination": "Hyderabad",
+      "price": "₹ 5,190",
+      "id": "141b"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/IX.png?v=19",
+      "name": "Air India",
+      "seatType": "6E 684",
+      "startTime": "22:00",
+      "endTime": "23:20",
+      "timeTaken": "01 h 20 m",
+      "stop": "Non stop",
+      "departure": "Hyderabad",
+      "destination": "Bengaluru",
+      "price": "₹ 5,190",
+      "id": "503d"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/AI.png?v=19",
+      "name": "SpiceJet",
+      "seatType": "6E 684",
+      "startTime": "22:00",
+      "endTime": "23:20",
+      "timeTaken": "01 h 20 m",
+      "stop": "Non stop",
+      "departure": "Uttarpradesh",
+      "destination": "Mysore",
+      "price": "₹ 5,190",
+      "id": "37c1"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/QP.png?v=19",
+      "name": "Akasa Air",
+      "seatType": "QP 1736",
+      "startTime": "03:20",
+      "endTime": "23:20",
+      "timeTaken": "01 h 10 m",
+      "stop": "Non stop",
+      "departure": "Mumbai",
+      "destination": "Chennai",
+      "price": "₹ 7,190",
+      "id": "2fdc"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/9I.png?v=19",
+      "name": "Alliance Air",
+      "seatType": "6E 684",
+      "startTime": "22:00",
+      "endTime": "23:20",
+      "timeTaken": "01 h 20 m",
+      "stop": "Non stop",
+      "departure": "Bengaluru",
+      "destination": "Hyderabad",
+      "price": "₹ 5,190",
+      "id": "4e46"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/QP.png?v=19",
+      "name": " Star India",
+      "seatType": "QP 1736",
+      "startTime": "05:50",
+      "endTime": "07:10",
+      "timeTaken": "01 h 10 m",
+      "stop": "Non stop",
+      "departure": "Chennai",
+      "destination": "Mumbai",
+      "price": "₹ 3,852",
+      "id": "18bb"
+    },
+    {
+      "imgUrl": "https://imgak.goibibo.com/flights-gi-assets/dt/common/icons/9I.png?v=19",
+      "name": "kataar Airways",
+      "seatType": "6E 684",
+      "startTime": "22:00",
+      "endTime": "23:20",
+      "timeTaken": "01 h 20 m",
+      "stop": "Non stop",
+      "departure": "Bidar",
+      "destination": "Bengaluru",
+      "price": "₹ 3,190",
+      "id": "e4d4"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "username": "Royalchallengers.bengaluru",
+      "image": "https://www.financialexpress.com/wp-content/uploads/2024/11/Royal-Challengers-Bengaluru-Players-List-in-IPL-Auction-2025.png",
+      "franchise": "Royal Challengers Bengaluru(RCB)"
+    },
+    {
+      "id": "2",
+      "username": "mumbaiindians",
+      "image": "https://i.cdn.newsbytesapp.com/images/l147_12391600177160.jpg",
+      "franchise": "Mumbai Indians(MI)"
+    },
+    {
+      "id": "3",
+      "username": "chennaiipl",
+      "image": "https://wallpapercave.com/wp/wp4166466.jpg",
+      "franchise": "Chennai Super Kings(CSK)"
+    },
+    {
+      "id": "4",
+      "username": "delhicapitals",
+      "image": "https://www.betrallyindia.com/wp-content/uploads/2020/03/delhi-capitals-logo.jpg",
+      "franchise": "Delhi Capitals(DC)"
+    },
+    {
+      "id": "5",
+      "username": "rajasthanroyals",
+      "image": "https://tse2.mm.bing.net/th?id=OIP.VgtER55T6nP8b7Or6Zz29wHaEK&pid=Api&P=0&h=180",
+      "franchise": "Rajasthan Royals(RR)"
+    },
+    {
+      "id": "6",
+      "username": "gujarat_titans",
+      "image": "https://st1.latestly.com/wp-content/uploads/2022/02/resize-2022-02-20T171559.581.jpg",
+      "franchise": "Gujarat Titans(GT)"
+    },
+    {
+      "id": "7",
+      "username": "sunrisershyd",
+      "image": "https://www.traditionalgames.in/wp-content/uploads/2023/04/Sunrisers-Hyderabad-dp-images-1024x1024.jpg",
+      "franchise": "SunRisers Hyderabad(SRH)"
+    },
+    {
+      "id": "8",
+      "username": "punjabkingsipl",
+      "image": "https://staticg.sportskeeda.com/editor/2022/12/f5eab-16718085351287-1920.jpg",
+      "franchise": "Punjab Kings(PBKS)"
+    },
+    {
+      "id": "9",
+      "username": "lucknowsupergiants",
+      "image": "https://editzstock.com/wp-content/uploads/2022/03/Lsg-editing-background.jpg",
+      "franchise": "Lucknow Super Giants(LSG)"
+    },
+    {
+      "id": "10",
+      "username": "kkriders",
+      "image": "https://tse4.mm.bing.net/th?id=OIP.a8yFhslTeEjLPPDYmNYvvQHaEZ&pid=Api&P=0&h=180",
+      "franchise": "Kolkata Knight Riders(KKR)"
+    }
+  ],
+  "washingMachines": [
+    {
+      "id": "1",
+      "imageUrl": "https://m.media-amazon.com/images/I/61QjBtPiQrL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "Whirlpool 8 Kg 5 Star StainWash Royal Plus Fully Automatic Top Load Washing Machine (SW ROYAL PLUS 7.5 (H) GREY 10YMW with In-Built Heater)",
+      "avgRating": 3.1,
+      "ratingCount": 11377,
+      "sales": "1K+ bought in past month",
+      "save": 2000,
+      "price": 17490,
+      "discount": 26,
+      "category": "Top",
+      "weight": "8kg",
+      "brand": "SW ROYAL PLUS"
+    },
+    {
+      "id": "2",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Sg0PhoK9L._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "HAIER 9 Kg 5 Star Powered by AI with 9 Swirl Wash, Fully Automatic Front Load Load Washing, Steam Refresh Program with Eco Inverter, Grey)",
+      "avgRating": 4.3,
+      "ratingCount": 1660,
+      "sales": "400+ bought in past month",
+      "save": 1000,
+      "price": 27500,
+      "discount": 30,
+      "category": "Front",
+      "weight": "9kg",
+      "brand": "HAIER"
+    },
+    {
+      "id": "3",
+      "imageUrl": "https://m.media-amazon.com/images/I/61U6ATsq7JL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "Godrej 8 Kg 5 Star Zero Pressure Technology Fills Tub 60% Faster, Auto Balance system,Fully-Automatic Top Load Washing Machine",
+      "avgRating": 4.6,
+      "ratingCount": 1475,
+      "sales": "150+ bought in past month",
+      "save": 2000,
+      "price": 13990,
+      "discount": 25,
+      "category": "Top",
+      "weight": "8kg",
+      "brand": "GODREJ"
+    },
+    {
+      "id": "4",
+      "imageUrl": "https://m.media-amazon.com/images/I/7127I5ARxBL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "Samsung 7 Kg Inverter 5 Star Semi Automatic Top Load Load Load Washing Machine (WT75B3200RR/TL, Light Grey & Red Base, Air turbo drying)",
+      "avgRating": 2.3,
+      "ratingCount": 2253,
+      "sales": "2k+ bought in past month",
+      "save": 1300,
+      "price": 11499,
+      "discount": 30,
+      "category": "Top",
+      "weight": "7kg",
+      "brand": "SAMSUNG"
+    },
+    {
+      "id": "5",
+      "imageUrl": "https://m.media-amazon.com/images/I/71kwJ51deXL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "Samsung 9 kg, 5star, AI Ecobubble, Super Speed, Wi-Fi, Hygiene Steam with Inbuilt Heater, Front Load Washing Machine (WW90DG6U24ASTL, NAVY)",
+      "avgRating": 5.1,
+      "ratingCount": 1570,
+      "sales": "1K+ bought in past month",
+      "save": 3000,
+      "price": 39990,
+      "discount": 35,
+      "category": "Front",
+      "weight": "9kg",
+      "brand": "SAMSUNG"
+    },
+    {
+      "id": "6",
+      "imageUrl": "https://m.media-amazon.com/images/I/71l+EeVZypL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "LG 8 Kg 5 Star Smart Inverter Technology Fully Automatic Top Load Washing Machine  Stainless Steel drum, LED Display, Smart Diagnosis, Middle Black)",
+      "avgRating": 3.3,
+      "ratingCount": 1660,
+      "sales": "300+ bought in past month",
+      "save": 2570,
+      "price": 37500,
+      "discount": 42,
+      "category": "Top",
+      "weight": "8kg",
+      "brand": "LG"
+    }
+  ],
+  "cart": [
+    {
+      "id": "7b5d",
+      "imageUrl": "https://m.media-amazon.com/images/I/61QjBtPiQrL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "Whirlpool 8 Kg 5 Star StainWash Royal Plus Fully Automatic Top Load Washing Machine (SW ROYAL PLUS 7.5 (H) GREY 10YMW with In-Built Heater)",
+      "quantity": 3,
+      "price": 17490,
+      "discount": 26,
+      "productId": "1"
+    },
+    {
+      "id": "1f0a",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Sg0PhoK9L._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "HAIER 9 Kg 5 Star Powered by AI with 9 Swirl Wash, Fully Automatic Front Load Load Washing, Steam Refresh Program with Eco Inverter, Grey)",
+      "quantity": 2,
+      "price": 27500,
+      "discount": 30,
+      "productId": "2"
+    },
+    {
+      "id": "f1dc",
+      "imageUrl": "https://m.media-amazon.com/images/I/71l+EeVZypL._AC_UY327_FMwebp_QL65_.jpg",
+      "name": "LG 8 Kg 5 Star Smart Inverter Technology Fully Automatic Top Load Washing Machine  Stainless Steel drum, LED Display, Smart Diagnosis, Middle Black)",
+      "quantity": 2,
+      "price": 37500,
+      "discount": 42,
+      "productId": "6"
+    }
+  ]
+}
